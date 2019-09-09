@@ -16,7 +16,7 @@ EAPHammer is a toolkit for performing targeted evil twin attacks against WPA2-En
 	./eaphammer --cert-wizard
 
 	# launch attack
-	./eaphammer -i wlan0 --channel 4 --auth wpa --essid CorpWifi --creds
+	./eaphammer -i wlan0 --channel 4 --auth wpa-eap --essid CorpWifi --creds
 
 Leverages a modified version of [hostapd-wpe](https://github.com/opensecurityresearch/hostapd-wpe) (shoutout to [Brad Anton](https://github.com/brad-anton) for creating the original), _dnsmasq_, [asleap](https://github.com/joswr1ght/asleap), [hcxpcaptool](https://github.com/ZerBea/hcxtools) and [hcxdumptool](https://github.com/ZerBea/hcxdumptool) for PMKID attacks, [Responder](https://github.com/SpiderLabs/Responder), and _Python 3.5+_.
 
