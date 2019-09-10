@@ -1,0 +1,3 @@
+Use `—cert-wizard` create to build new SSL certificates. Certs created using this mode are automatically imported into eaphammer's static configuration.
+
+The created server cert, along with its private key and CA certificate chain, will be saved as a single PEM file in `certs/server`. The full chain file is then copied to `certs/active`, which incorporates it into eaphammer's static configuration. The created certificate chain and key is then used by eaphammer until another cert is imported or created.
