@@ -1,7 +1,0 @@
-_Note: you will need to generate a certificate in order to perform this attack against most EAP networks. Please refer to [x.509 Certificate Generation](x.509-Certificate-Generation) for instructions on how to do this._
-
-_Note: you will need RADIUS creds in order to perform this attack against EAP implementations that use mutual authentication protocols such as MS-CHAPv2 for inner authentication. Please refer to [Considerations When Attacking WPA2-EAP Network](Considerations-When-Attacking-WPA2-EAP-Network)s for additional information._
-
-An Indirect Wireless Pivot is a technique for bypassing port-based access control mechanisms using rogue access point attacks. The attack requires the attacker to use two wireless network interfaces. The first network interface is used to obtain an IP address on the target network. Presumably, this first network interface is placed in quarantine by the NAC when this occurs. The attacker then uses a rogue AP attack to coerce a victim into connecting to the attacker's second wireless interface. The attacker then exploits the victim in some way, allowing the attacker to place a timed payload on the victim's device. The attacker then shuts down the rogue access point, allowing the victim to reassociate with the target network. The attacker then waits for the timed payload to execute and send a reverse shell back to the first interface, allowing the attacker to escape the quarantine.
-
-EAPHammer can be used to perform Indirect Wireless Pivots, as described in the following sections.
