@@ -17,7 +17,7 @@
   * [VI.2 - Controlling Channel Width, Enabling MIMO / Channel Bonding](VI.-Attacking-802.11n-Networks#vi2---controlling-channel-width-enabling-mimo--channel-bonding)
   * [VI.3 - Advanced Usage: Specifying Primary and Secondary Channels, Channel Bonding](VI.-Attacking-802.11n-Networks#vi3---advanced-usage-specifying-primary-and-secondary-channels-channel-bonding)
   * [VI.4 - Advanced Usage: Max Spatial Streams, SMPS, and More](VI.-Attacking-802.11n-Networks#vi4---advanced-usage-max-spatial-streams-smps-and-more)
-* ### [test](VII.-Hardware-Modes:-802.11b,-802.11g,-802.11a,-802.11n,-etc)
+* ### [test](VII.-Hardware-Modes)
 5. ### [Attacking WPA-EAP and WPA2-EAP Networks](Attacking-WPA-EAP-and-WPA2-EAP-Networks)
 * [Considerations When Attacking WPA2-EAP Networks](Considerations-When-Attacking-WPA2-EAP-Networks)
 * [Using AutoCrack](Using-AutoCrack)
