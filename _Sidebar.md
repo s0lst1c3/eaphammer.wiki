@@ -20,6 +20,8 @@
 * ### [VII. Hardware Modes](VII.-Hardware-Modes)
 * ### [Attacking WPA-EAP and WPA2-EAP Networks](Attacking-WPA-EAP-and-WPA2-EAP-Networks)
   * [VIII.1 - Considerations When Attacking WPA2-EAP Networks](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii1---considerations-when-attacking-wpa2-eap-networks)
+  * [VIII.2 - Controlling EAP Negotiation (EAP Downgrade Attacks)](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii2---controlling-eap-negotiation-eap-downgrade-attacks)
+    * [VIII.2.a - Balanced Approach (default)](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii2a---balanced-approach-default)
 * [Considerations When Attacking WPA2-EAP Networks](Considerations-When-Attacking-WPA2-EAP-Networks)
 * [Using AutoCrack](Using-AutoCrack)
 * [EAPHammer User Database](EAPHammer-User-Database)
