@@ -8,7 +8,7 @@
 * [x.509 Certificate Generation](x.509-Certificate-Generation)
 * [Stealing RADIUS Credentials Using EAPHammer](Stealing-RADIUS-Credentials-Using-EAPHammer)
 * [Stealing AD Credentials Using Hostile Portal Attacks](Stealing-AD-Credentials-Using-Hostile-Portal-Attacks)
-## [IV. Indirect Wireless Pivots](IV.-Indirect-Wireless-Pivots)
+* [IV. Indirect Wireless Pivots](IV.-Indirect-Wireless-Pivots)
 * [IV.1 Performing Indirect Wireless Pivots Using Hostile Portal Attacks](IV.-Indirect-Wireless-Pivots#iv1-performing-indirect-wireless-pivots-using-hostile-portal-attacks)
 * [IV.2 Indirect Wireless Pivots - A Generalized Strategy](IV.-Indirect-Wireless-Pivots#iv2---indirect-wireless-pivots---a-generalized-strategy)
 2. ### [Performing Captive Portal Attacks](Performing-Captive-Portal-Attacks)
