@@ -18,7 +18,7 @@
   * [VI.3 - Advanced Usage: Specifying Primary and Secondary Channels, Channel Bonding](VI.-Attacking-802.11n-Networks#vi3---advanced-usage-specifying-primary-and-secondary-channels-channel-bonding)
   * [VI.4 - Advanced Usage: Max Spatial Streams, SMPS, and More](VI.-Attacking-802.11n-Networks#vi4---advanced-usage-max-spatial-streams-smps-and-more)
 * ### [VII. Hardware Modes](VII.-Hardware-Modes)
-* ### [Attacking WPA-EAP and WPA2-EAP Networks](Attacking-WPA-EAP-and-WPA2-EAP-Networks)
+* ### [VIII. Attacking WPA EAP and WPA2 EAP Networks](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks)
   * [VIII.1 - Considerations When Attacking WPA2-EAP Networks](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii1---considerations-when-attacking-wpa2-eap-networks)
   * [VIII.2 - Controlling EAP Negotiation (EAP Downgrade Attacks)](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii2---controlling-eap-negotiation-eap-downgrade-attacks)
     * [VIII.2.a - Balanced Approach (default)](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii2a---balanced-approach-default)
@@ -28,8 +28,6 @@
     * [VIII.2.e Manually controlling EAP negotiation](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii2e-manually-controlling-eap-negotiation)
     * [VIII.2.f Custom EAP User files](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii2f-custom-eap-user-files)
   * [VIII.3 - Using AutoCrack](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii3---using-autocrack)
-* [Considerations When Attacking WPA2-EAP Networks](Considerations-When-Attacking-WPA2-EAP-Networks)
-* [Using AutoCrack](Using-AutoCrack)
 * [EAPHammer User Database](EAPHammer-User-Database)
   * Basic Usage
     * [Listing Users](Listing-Users)
