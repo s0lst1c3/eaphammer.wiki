@@ -53,3 +53,4 @@
   * [XIV.5 - Regenerating Diffie Hellman (DH) Parameters `--cert-wizard dh`](XIV.-Cert-Wizard#xiv5---regenerating-diffie-hellman-dh-parameters---cert-wizard-dh)
   * [XIV.6 - Overriding EAPHammer's Static Configuration](XIV.-Cert-Wizard#xiv6---overriding-eaphammers-static-configuration)
 * ### [XV. Advanced Granular Controls](XV.-Advanced-Granular-Controls)
+## [Acknowledgements](Acknowledgements)
