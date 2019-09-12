@@ -9,7 +9,7 @@ The primary modes you'll most likely need to concern yourself with are:
 - __802.11g__ - Used for creating 2.4GHz access points
 - __802.11n__ - Can be used on both the 2.4GHz and 5GHz spectrums. 
 
-802.11n is complicated enough that it has been given its own section within this document, which you should read if you plan to use it. See: [VI - Attacking 802.11n Networks](#vi---attacking-80211n-networks)
+802.11n is complicated enough that it has been given its own section within this document, which you should read if you plan to use it. See: [VI. Attacking 802.11n Networks](VI.-Attacking-802.11n-Networks)
 
 If the --hw-mode flag is not used, eaphammer will automatically select 802.11a or 802.11g depending on whether you have specified a 2.4GHz or 5GHz channel. For example:
 
