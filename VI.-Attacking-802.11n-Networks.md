@@ -80,7 +80,7 @@ The primary and secondary channel that you choose must combine to create a valid
 
 ```
 # this will not work: can't have a secondary channel less that 1
-./eaphammer -i wlan0
+./eaphammer -i wlan0 \
 	-e oops \
 	--hw-mode n \
 	--channel 1 \
