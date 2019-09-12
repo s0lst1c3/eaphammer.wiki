@@ -4,6 +4,10 @@ _Note: you will need RADIUS creds in order to perform this attack against EAP im
 
 To perform a captive portal attack using eaphammer, use the --captive-portal flag as shown below.
 ```
-./eaphammer --bssid 1C:7E:E5:97:79:B1 --essid HappyMealz --channel 149 --interface wlan0 --captive-portal
+./eaphammer --bssid 1C:7E:E5:97:79:B1 \
+    --essid HappyMealz \
+    --channel 149 \
+    --interface wlan0 \
+    --captive-portal
 ```
 This will cause eaphammer to execute an evil twin attack in which the HTTP(S) traffic of all affected wireless clients are redirected to a website you control. Eaphammer will leverage Apache2 to serve web content out of /var/www/html if used with the default Apache2 configuration. Future iterations of eaphammer will provide an integrated HTTP server and website cloner for attacks against captive portal login pages.
