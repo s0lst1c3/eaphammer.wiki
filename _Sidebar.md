@@ -35,7 +35,7 @@
     * [IX.1.c - Deleting Users](IX.-EAPHammer-User-Database#ix1c---deleting-users)
     * [IX.1.d - Updating Users](IX.-EAPHammer-User-Database#ix1d---updating-users)
     * [IX.1.e - Search Filters](IX.-EAPHammer-User-Database#ix1e---search-filters)
-  * [IX.2 - Advanced Usage](IX.-EAPHammer-User-Database#x2---advanced-usage)
+  * [IX.2 - Advanced Usage](IX.-EAPHammer-User-Database#ix2---advanced-usage)
 * ### [X. ESSID Cloaking](X.-ESSID-Cloaking)
 * ### [XI. Using Karma](XI.-Using-Karma)
 * ### [XII. PMKID Attacks Against WPA PSK and WPA2 PSK Networks](XII.-PMKID-Attacks-Against-WPA-PSK-and-WPA2-PSK-Networks)
