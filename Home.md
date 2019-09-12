@@ -5,6 +5,8 @@
 
 ![Black Hat Arsenal | USA 2017](https://camo.githubusercontent.com/82844a802772d83affc1763f892041d3afcf59df/68747470733a2f2f72617763646e2e6769746861636b2e636f6d2f746f6f6c7377617463682f6261646765732f386264396265366461633261316434343533363730303166323337313137366363353061353730372f617273656e616c2f7573612f323031372e737667)
 
+Current release: [v1.9.0](https://example.com)
+
 Supports Python 3.5+.
 
 ## Overview
@@ -38,7 +40,13 @@ Features
 - Fast and automated PMKID attacks against PSK networks using hcxtools
 - Password spraying across multiple usernames against a single ESSID
 
-### New (as of Version 1.7.0)(latest): 
+### New (as of Version 1.9.0): Wiki
+Documentation has now been moved to a Wiki (thanks [@FreqyXin](https://twitter.com/FreqyXin)!)
+
+### EAP Downgrade Attacks (as of Version 1.8.1)
+See: [http://solstice.sh/wireless/eaphammer/2019/09/10/eap-downgrade-attacks/](http://solstice.sh/wireless/eaphammer/2019/09/10/eap-downgrade-attacks/)
+
+### WPA/2-PSK Handshake Features (as of Version 1.7.0): 
 EAPHammer now supports WPA/2-PSK along with WPA handshake captures.
 
 ### OWE (added as of Version 1.5.0):
@@ -46,9 +54,6 @@ EAPHammer now supports rogue AP attacks against OWE and OWE-Transition mode netw
 
 ### PMF (added as of Version 1.4.0)
 EAPHammer now supports 802.11w (Protected Management Frames), Loud Karma attacks, and Known Beacon attacks (documentation coming soon).
-
-### GTC Downgrade Attacks
-EAPHammer will now automatically attempt a GTC Downgrade attack against connected clients in an attempt to capture plaintext credentials (see: https://www.youtube.com/watch?v=-uqTqJwTFyU&feature=youtu.be&t=22m34s). 
 
 ### Improved Certificate Handling
 EAPHammer's Cert Wizard has been expanded to provide users with the ability to create, import, and manage SSL certificates in a highly flexible manner. Cert Wizard's previous functionality has been preserved as Cert Wizard's Interactive Mode, which uses the same syntax as previous versions. See [XIV. Cert Wizard](XIV.-Cert-Wizard) for additional details.
