@@ -8,13 +8,20 @@ If these configuration files are not enough, eaphammer can also be configured us
 * The parameters set in the config files serve as default values each corresponding command line option.
 You can also load a hostapd config file manually using the `--manual-config` flag. When the `--manual-config` flag is used, eaphammer will completely ignore both command line options and config file parameters. Example:
 ```
-./eaphammer -i wlan0 --manual-config hostapd.conf
+./eaphammer -i wlan0 \
+	--manual-config hostapd.conf
 ```
 You can also save hostapd configurations for reuse using the `--save-config` flag. You can then reuse the config file using the `--manual-config` flag as shown in the previous example. The following command executes a rogue access point and saves the config for later use:
 ```
-./eaphammer -i wlan0 -e pleaseRecycle --creds --save-config myconfig.conf
+./eaphammer -i wlan0 \
+	-e pleaseRecycle \
+	--creds \
+	--save-config myconfig.conf
 ```
 You can even use the `--save-config-only` flag to generate a config file without actually executing an attack:
 ```
-./eaphammer -i wlan0 -e saveForLater --creds --save-config-only myconfig.conf
+./eaphammer -i wlan0 \
+	-e saveForLater \
+	--creds \
+	--save-config-only myconfig.conf
 ```
