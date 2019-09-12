@@ -15,8 +15,9 @@ Before you begin the attack, make sure you have the following:
 
 **Step 1**  - Connect to the target network using **Interface A**
 
-**Step 2** - Use the payload_generator to generate a timed payload to execute on the victim. If your payload is a reverse shell, make sure to configure it so that it connects back to **Interface A**.
+**Step 2** - Use a tool of your choice to generate a timed payload to execute on the victim. If your payload is a reverse shell, make sure to configure it so that it connects back to **Interface A**.
 ```
+# example only
 ./payload_generator --delay DELAY_IN_SECONDS --command COMMAND --args ARGS
 ```
 **Step 3** - Execute a Hostile Portal Attack using EAPHammer, making sure to add the --pivot flag as shown below. Make sure to use **Interface B** to execute the attack.
