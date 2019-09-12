@@ -1,4 +1,4 @@
-_Note: It is highly recommended to read [Hardware Modes: 802.11b / 802.11g / 802.11a / 802.11n / etc](https://github.com/freqyXin/eaphammer/wiki/Hardware-Modes:-802.11b--802.11g--802.11a--802.11n--etc) prior to this section. Note: at the moment, EAPHammer does not support DSSS. This section is written with the implicit understanding that OFDM is being used. If you don't know what any of this means, that's totally fine. I just added this note to save myself time answering nitpicky Github issues._
+_Note: It is highly recommended to read [VII. Hardware Modes](VII.-Hardware-Modes) prior to this section. Note: at the moment, EAPHammer does not support DSSS. This section is written with the implicit understanding that OFDM is being used. If you don't know what any of this means, that's totally fine. I just added this note to save myself time answering nitpicky Github issues._
 
 
 This section describes how to use EAPHammer to attack networks that use 802.11n. Since attacking these networks effectively requires a basic understanding of 802.11n concepts such as MIMO and channel bonding, it's probably a good idea to give yourself a crash course on 802.11n by reading this short article (or similar):
@@ -37,7 +37,7 @@ If 802.11n mode is enabled and the --channel-width flag is not used, eaphammer w
 
 *Note: this is an Advanced Usage section. The command line options demonstrated in this section can be revealed using eaphammer's advanced help module: ./eaphammer -hh*
 
-As we described in [VI.1 - 802.11n Basics - Creating Rogue APs with 20Mhz Channel Widths](#VI.1---802.11n-Basics---Creating-Rogue-APs-with-20Mhz-Channel-Widths), access points with a channel width greater than 20MHz are created using a process known as Channel Bonding. Simply put: Channel Bonding is the process of combining two 20MHz channels to create a channel that is 40MHz wide. This allows for greater throughput. The two 20MHz channels are referred to as the primary and secondary channel, respectively.
+As we described in [VI.1 - 802.11n Basics - Creating Rogue APs with 20Mhz Channel Widths](VI.-Attacking-802.11n-Networks#vi1---80211n-basics---creating-rogue-aps-with-20mhz-channel-widths), access points with a channel width greater than 20MHz are created using a process known as Channel Bonding. Simply put: Channel Bonding is the process of combining two 20MHz channels to create a channel that is 40MHz wide. This allows for greater throughput. The two 20MHz channels are referred to as the primary and secondary channel, respectively.
 
 The primary channel is specified using the --channel flag. The secondary channel is automatically calculated at a 20MHz offset from the primary channel. 
 
@@ -68,4 +68,4 @@ There is a more complete list of 802.11n options intended for advanced users tha
 
 	./eaphammer -hh
 
-Note that if you plan on using these advanced options, you should also read the [XI - Advanced Granular Controls](#xi---advanced-granular-controls) section of this document.  
+Note that if you plan on using these advanced options, you should also read the [XV.-Advanced-Granular-Controls](https://github.com/s0lst1c3/eaphammer/wiki/XV.-Advanced-Granular-Controls) section of this document.  
