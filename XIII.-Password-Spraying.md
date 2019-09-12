@@ -1,6 +1,10 @@
 EAPHammer allows the user to check for password reuse across multiple RADIUS accounts using its password spraying feature. To leverage this feature, use the `--eap-spray` flag as shown below:
 ```
-./eaphammer --eap-spray --interface-pool wlan0 wlan1 wlan2 wlan3 wlan4 --essid example-wifi --password bananas --user-list users.txt
+./eaphammer --eap-spray \
+	--interface-pool wlan0 wlan1 wlan2 wlan3 wlan4 \
+	--essid example-wifi \
+	--password bananas \
+	--user-list users.txt
 ```
 Most of these flags are pretty self-exlanatory. The `--eap-spray` flag tells eaphammer to perform a password spraying attack. The `--essid` flag is used to specify the target network, the `--password` flag is used to specify the password to spray, and the `--user-list` flag is used to supply a user list file to eaphammer. A user list file is like a wordlist, but contains usernames instead of password candidates. Eaphammer will attempt to authenticate against the network specified by `--essid` using every username in the file specified by `--user-list` paired with the password specified by `--password`.
 
