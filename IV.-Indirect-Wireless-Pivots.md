@@ -8,10 +8,9 @@ EAPHammer can be used to perform Indirect Wireless Pivots, as described in the f
 
 ## IV.1 Performing Indirect Wireless Pivots Using Hostile Portal Attacks
 
-
 Before you begin the attack, make sure you have the following:
 
-1. RADIUS creds for a number of victim devices (see [Considerations When Attacking WPA2-EAP Networks](Considerations-When-Attacking-WPA2-EAP-Networks))
+1. RADIUS creds for a number of victim devices (see [VIII.1 - Considerations When Attacking WPA2-EAP Networks](VIII.-Attacking-WPA-EAP-and-WPA2-EAP-Networks#viii1---considerations-when-attacking-wpa2-eap-networks))
 2. Two network interfaces: we will call these **Interface A** and **Interface B**.
 
 **Step 1**  - Connect to the target network using **Interface A**
