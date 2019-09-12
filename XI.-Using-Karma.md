@@ -4,5 +4,11 @@ _**Warning: EAPHammer does not yet support the use of ACLs to limit the scope of
 
 With that out of the way, here's a usage example:
 ```
-./eaphammer -i wlan0 --essid lulz --cloaking full -c 1 --auth open --hostile-portal --karma
+./eaphammer -i wlan0 
+	--essid lulz \
+	--cloaking full \
+	-c 1 \
+	--auth open \
+	--hostile-portal \
+	--karma
 ```
