@@ -8,7 +8,9 @@ For most use cases, just stick with the [IX.1 - Basic Usage](IX.-EAPHammer-User-
 
 To list entries in the database, use the --list flag as shown below:
 
-	./ehdb --list
+```
+./ehdb --list
+```
 
 You can also filter for users that match specific attributes. Please see [IX.1.e - Search Filters](IX.-EAPHammer-User-Database#ix1e---search-filters) for additional information.
 
@@ -21,11 +23,19 @@ At minimum, each user that you add to the database needs to have the following a
 
 To add an identity and password to the database:
 
-	./ehdb --add --identity USERNAME --password Passw0rd!
+```
+./ehdb --add \
+	--identity USERNAME \
+	--password Passw0rd!
+```
 
 To add an identity and NT password hash to the database:
 
-	./ehdb --add --identity USERNAME --password Passw0rd!
+```
+./ehdb --add \
+	--identity USERNAME \
+	--password Passw0rd!
+```
 
 There are other attributes that you can specify as well (see [IX.2 - Advanced Usage](IX.-EAPHammer-User-Database#ix2---advanced-usage)). However, the default attributes will work in the vast majority of situations, so try not to worry about those unless you absolutely have to.
 
@@ -33,11 +43,17 @@ There are other attributes that you can specify as well (see [IX.2 - Advanced Us
 
 To remove an identity from the database:
 
-	./ehdb --delete --identity-is USERNAME
+```
+./ehdb --delete \
+	--identity-is USERNAME
+```
 
 To remove all identities from the datbase:
 
-	./ehdb --delete --delete-all
+```
+./ehdb --delete \
+	--delete-all
+```
 
 You can also delete multiple users at once by using search filters. Please see [IX.1.e - Search Filters](IX.-EAPHammer-User-Database#ix1e---search-filters) for additional information.
 
