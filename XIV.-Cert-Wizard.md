@@ -94,6 +94,7 @@ For example, the following command generates and imports a self-signed certifica
 
 ```
 ./eaphammer --bootstrap \
+	--cn bugreport
 	--country US\
 	--state Washington\
 	--locale Seattle\
