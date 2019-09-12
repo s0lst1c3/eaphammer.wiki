@@ -1,6 +1,6 @@
 EAPHammer's database is really just an interface to hostapd's eap\_user file. 
 
-For most use cases, just stick with the [VIII.3.a - Basic Usage](#viii3a---basic-usage) section found below.
+For most use cases, just stick with the [X.1 - Basic Usage](IX.-EAPHammer-User-Database#x1---basic-usage) section found below.
 
 ## X.1 - Basic Usage
 
@@ -10,7 +10,7 @@ To list entries in the database, use the --list flag as shown below:
 
 	./ehdb --list
 
-You can also filter for users that match specific attributes. Please see [VIII.3.ae - Search Filters](#viii3ae---search-filters) for additional information.
+You can also filter for users that match specific attributes. Please see [X.1.e - Search Filters](IX.-EAPHammer-User-Database#x1e---search-filters) for additional information.
 
 ### X.1.b - Adding Users
 
@@ -27,9 +27,7 @@ To add an identity and NT password hash to the database:
 
 	./ehdb --add --identity USERNAME --password Passw0rd!
 
-There are other attributes that you can specify as well (see [VIII.3.b - Advanced Usage](#viii3b---advanced-usage)). However,
-the default attributes will work in the vast majority of situations, so try not to worry about those
-unless you absolutely have to.
+There are other attributes that you can specify as well (see [X.2 - Advanced Usage](IX.-EAPHammer-User-Database#x2---advanced-usage)). However, the default attributes will work in the vast majority of situations, so try not to worry about those unless you absolutely have to.
 
 ### X.1.c - Deleting Users
 
@@ -41,7 +39,7 @@ To remove all identities from the datbase:
 
 	./ehdb --delete --delete-all
 
-You can also delete multiple users at once by using search filters. Please see [VIII.3.ae - Search Filters](#viii3ae---search-filters) for additional information.
+You can also delete multiple users at once by using search filters. Please see [X.1.e - Search Filters](IX.-EAPHammer-User-Database#x1e---search-filters) for additional information.
 
 ### X.1.d - Updating Users
 
