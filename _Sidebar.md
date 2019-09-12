@@ -38,7 +38,7 @@
   * [X.2 - Advanced Usage](IX.-EAPHammer-User-Database#x2---advanced-usage)
 * ### [X. ESSID Cloaking](X.-ESSID-Cloaking)
 * ### [XI. Using Karma](XI.-Using-Karma)
-* ### [PMKID Attacks Against WPA-PSK and WPA2-PSK Networks](PMKID-Attacks-Against-WPA-PSK-and-WPA2-PSK-Networks)
+* ### [XII. PMKID Attacks Against WPA PSK and WPA2 PSK Networks](XII.-PMKID-Attacks-Against-WPA-PSK-and-WPA2-PSK-Networks)
 * ### [Password Spraying](Password-Spraying)
 * ### [Cert Wizard](Cert-Wizard)
 * [Interactive Mode](Interactive-Mode)
