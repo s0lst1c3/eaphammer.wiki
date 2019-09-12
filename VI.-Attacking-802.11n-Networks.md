@@ -30,12 +30,23 @@ The --channel-width flag is used to manually specify the access point's channel 
 
 To create a rogue 802.11n AP with a 20Mhz channel width:
 
+```
 ./eaphammer -i wlan0 \
---essid lulz0rz --hw-mode n --channel 1 --channel-width 20
+	--essid lulz0rz \
+	--hw-mode n \
+	--channel 1 \
+	--channel-width 20
+```
 
 To create a rogue 892.11n AP with a 40MHz channel width:
 
-	./eaphammer -i wlan0 --essid lulz0rz --hw-mode n --channel 1 --channel-width 40
+```
+./eaphammer -i wlan0 \
+    --essid lulz0rz \
+	--hw-mode n \
+	--channel 1 \
+	--channel-width 40
+```
 
 If 802.11n mode is enabled and the --channel-width flag is not used, eaphammer will create a rogue AP with a default 20MHz channel width.
 
@@ -49,24 +60,51 @@ The primary channel is specified using the --channel flag. The secondary channel
 
 You can use the --ht40 flag to manually place the secondary channel either above or below the primary channel on the frequency spectrum.
 
-	# secondary channel above primary channel
-	./eaphammer -e spikeyfruit -i wlan0 -c 1 --hw-mode n --ht40 plus
+```
+# secondary channel above primary channel
+./eaphammer -e spikeyfruit \
+	-i wlan0 \
+	-c 1 \
+	--hw-mode n \
+	--ht40 plus
 
-	# secondary channel below primary channel
-	./eaphammer -e spikeyfruit -i wlan0 -c 6 --hw-mode n --ht40 minus
+# secondary channel below primary channel
+./eaphammer \
+    -e spikeyfruit \
+    -i wlan0 \
+    -c 6 \
+    --hw-mode n \
+    --ht40 minus
+```
 
 The primary and secondary channel that you choose must combine to create a valid 40Mhz channel. For example, the following command will fail because resulting 40Mhz channel would fall below the 2.4GHz spectrum:
 
-	# this will not work: can't have a secondary channel less that 1
-	./eaphammer -e oops --hw-mode n --channel 1 --channel-width 40 --ht40 minus
+```
+# this will not work: can't have a secondary channel less that 1
+./eaphammer -e oops \
+	--hw-mode n \
+	--channel 1 \
+	--channel-width 40 \
+	--ht40 minus
+```
 
 To make things easier, you can let eaphammer choose a valid secondary channel for you. This is done either by using --ht40 auto or by omitting the --ht40 flag completely:
 
-	# automatically selects a valid secondary channel
-	./eaphammer -e easyPeasy --hw-mode n --channel 1 --channel-width 40 --ht40 auto
+```
+# automatically selects a valid secondary channel
+./eaphammer -e easyPeasy \
+	--hw-mode n \
+	--channel 1 \
+	--channel-width 40 \
+	--ht40 auto
 
-	# also automatically selects a valid secondary channel (with less typing)
-	./eaphammer -e ezpz --hw-mode n --channel 1 --channel-width 40 
+# also automatically selects a valid secondary channel (with less typing)
+./eaphammer -e ezpz \
+	--hw-mode n \
+	--channel 1 \
+	--channel-width 40 
+
+```
 
 ## VI.4 - Advanced Usage: Max Spatial Streams, SMPS, and More
 
