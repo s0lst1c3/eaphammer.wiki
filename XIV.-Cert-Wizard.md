@@ -130,6 +130,7 @@ Usage example:
 ```
 
 **Full certificate chain in single file and server private key in separate file (i.e. "Let's Encrypt" certificate format):**
+
 Usage example:
 
 ```
@@ -139,6 +140,7 @@ Usage example:
 ```
 
 **Server certificate and private key in combined PEM file, CA certificate in separate file:**
+
 Usage example:
 
 ```
@@ -148,6 +150,7 @@ Usage example:
 ```
 
 **Full certificate chain and private key in single PEM file:**
+
 Usage example:
 
 ```
