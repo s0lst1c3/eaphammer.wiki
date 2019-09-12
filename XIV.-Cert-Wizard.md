@@ -77,7 +77,7 @@ If the CA certificate and private key have been combined into a single PEM file,
 
 The flags listed in this section are used to set the subject and attributes of both self-signed and CA-signed  certificates created with Cert Wizard.
 
-The --cn flag is used to set the Common Name (CN) of the generated certificate, and is mandatory:\
+The --cn flag is used to set the Common Name (CN) of the generated certificate, and is mandatory:
  
 - __--cn__ - Specify certificate common name (CN)
 
@@ -118,8 +118,8 @@ EAPHammer doesn't limit you to certificates created with Cert Wizard. You can al
 
 Imported certificates can be of any of the following formats, so long as they are in PEM format:
 
-**Server certificate, CA certificate, and server private key all in separate files:**\
-Usage example:\
+**Server certificate, CA certificate, and server private key all in separate files:**
+Usage example:
 
 ```
 ./eaphammer --cert-wizard import \
@@ -128,8 +128,8 @@ Usage example:\
 	--private-key /path/to/server_key.pem
 ```
 
-**Full certificate chain in single file and server private key in separate file (i.e. "Let's Encrypt" certificate format):**\
-Usage example:\
+**Full certificate chain in single file and server private key in separate file (i.e. "Let's Encrypt" certificate format):**
+Usage example:
 
 ```
 ./eaphammer --cert-wizard import \
@@ -137,8 +137,8 @@ Usage example:\
 	--private-key /path/to/private_key.pem
 ```
 
-**Server certificate and private key in combined PEM file, CA certificate in separate file:**\
-Usage example:\
+**Server certificate and private key in combined PEM file, CA certificate in separate file:**
+Usage example:
 
 ```
 ./eaphammer --cert-wizard import \
@@ -146,8 +146,8 @@ Usage example:\
 	--ca-cert /path/to/ca_cert.pem
 ```
 
-**Full certificate chain and private key in single PEM file:**\
-Usage example:\
+**Full certificate chain and private key in single PEM file:**
+Usage example:
 
 ```
 ./eaphammer --cert-wizard import \
