@@ -119,6 +119,7 @@ EAPHammer doesn't limit you to certificates created with Cert Wizard. You can al
 Imported certificates can be of any of the following formats, so long as they are in PEM format:
 
 **Server certificate, CA certificate, and server private key all in separate files:**
+
 Usage example:
 
 ```
