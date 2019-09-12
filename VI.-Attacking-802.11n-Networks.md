@@ -12,7 +12,12 @@ There are more in-depth tutorials on 802.11n out there, but the one referenced a
 
 To perform a basic rogue AP attack using 802.11n, use the --hw-mode n flag as shown below:
 
-	./eaphammer -i wlan0 --essid lulz0rz --hw-mode n --channel 1
+```
+./eaphammer -i wlan0 \
+    --essid lulz0rz \
+    --hw-mode n \
+    --channel 1
+```
 
 This will spawn a rogue access point that uses 802.11n with a 20MHz channel width. The actual hardware mode used by the rogue AP will automatically be set to one of the following values:
 
@@ -25,7 +30,8 @@ The --channel-width flag is used to manually specify the access point's channel 
 
 To create a rogue 802.11n AP with a 20Mhz channel width:
 
-	./eaphammer -i wlan0 --essid lulz0rz --hw-mode n --channel 1 --channel-width 20
+./eaphammer -i wlan0 \
+--essid lulz0rz --hw-mode n --channel 1 --channel-width 20
 
 To create a rogue 892.11n AP with a 40MHz channel width:
 
