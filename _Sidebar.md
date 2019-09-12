@@ -47,7 +47,7 @@
     * [Bootstrap Mode](Bootstrap-Mode)
     * [Using External CA Certs and Keys](Using-External-CA-Certs-and-Keys)
     * [Certificate Attributes](Certificate-Attributes)
-* [Importing Certificates and Keys](Importing-Certificates-and-Keys)
+* [XIV.3 - Importing Certificates and Keys `--cert-wizard import`](XIV.-Cert-Wizard#xiv3---importing-certificates-and-keys---cert-wizard-import)
   * [Password Protected Private Keys](Password-Protected-Private-Keys)
 * [Listing Previously Imported or Created Certificates](Listing-Previously-Imported-or-Created-Certificates)
 * [Regenerating Diffie Hellman (DH) Parameters](Regenerating-Diffie-Hellman-(DH)-Parameters)
