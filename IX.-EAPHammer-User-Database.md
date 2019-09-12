@@ -6,7 +6,7 @@ For most use cases, just stick with the [IX.1 - Basic Usage](IX.-EAPHammer-User-
 
 ### IX.1.a - Listing Users
 
-To list entries in the database, use the --list flag as shown below:
+To list entries in the database, use the `--list` flag as shown below:
 
 ```
 ./ehdb --list
@@ -33,8 +33,8 @@ To add an identity and NT password hash to the database:
 
 ```
 ./ehdb --add \
-	--identity USERNAME \
-	--password Passw0rd!
+	--identity USERNAME2 \
+	--nt-hash ea66bb09dd4806402e54797e3bb10231
 ```
 
 There are other attributes that you can specify as well (see [IX.2 - Advanced Usage](IX.-EAPHammer-User-Database#ix2---advanced-usage)). However, the default attributes will work in the vast majority of situations, so try not to worry about those unless you absolutely have to.
@@ -59,13 +59,13 @@ You can also delete multiple users at once by using search filters. Please see [
 
 ### IX.1.d - Updating Users
 
-To update a user's password (or other attribute), just use the --add flag. The existing user entry will be updated to reflect your modifications.
+To update a user's password (or other attribute), just use the `--add` flag. The existing user entry will be updated to reflect your modifications.
 
 ### IX.1.e - Search Filters
 
-You can use search filters to narrow the output of the --list flag and to delete multiple users using the --delete flag.
+You can use search filters to narrow the output of the `--list` flag and to delete multiple users using the `--delete` flag.
 
-Filter options for --list and --delete:
+Filter options for `--list` and `--delete`:
 
  - __--by-phase PHASE__ - Filter by phase (1 or 2).
  - __--identity-is IDENTITY__ - Filter by identity (exact match)
@@ -78,7 +78,7 @@ Filter options for --list and --delete:
 
 ## IX.2 - Advanced Usage
 
-Aside from --identity, --password, and --nt-hash, you probably won't need to use these options except for rare edge cases. However, they are there if you need them.
+Aside from `--identity`, `--password`, and `--nt-hash`, you probably won't need to use these options except for rare edge cases. However, they are there if you need them.
 
 Options for adding a user to database:
 
