@@ -2,8 +2,8 @@
 ### [Home](Home)
 
 ## [Setup Guide](Setup-Guide)
-* [I. Kali Setup Instructions](Setup-Guide#i-kali-setup-instructions)
-* [II. Other Distros](Setup-Guide#i-kali-setup-instructions)
+* ### [I. Kali Setup Instructions](Setup-Guide#i-kali-setup-instructions)
+* ### [II. Other Distros](Setup-Guide#i-kali-setup-instructions)
 ## [Usage Guide](Usage-Guide)
 * ### [I. x.509 Certificate Generation](I.-x.509-Certificate-Generation)
 * ### [II. Stealing RADIUS Credentials Using EAPHammer](II.-Stealing-RADIUS-Credentials-Using-EAPHammer)
