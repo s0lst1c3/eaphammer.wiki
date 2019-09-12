@@ -1,4 +1,4 @@
-To execute a rogue access point attack against a network that uses WPA2-EAP, just use the --auth flag as shown below:
+To execute a rogue access point attack against a network that uses WPA2-EAP, just use the `--auth` flag as shown below:
 
 ```
 ./eaphammer -i wlan0 \
