@@ -1,3 +1,4 @@
+## Prior Work
 This tool either builds upon, is inspired by, or directly incorporates nearly fifteen years of prior research and development from the following awesome people:
 
 #### Original WPE Patches
@@ -65,3 +66,7 @@ Name(s):
 
 Relevant work:
 * [WPA3: A Missed Opportunity](https://www.mathyvanhoef.com/2018/06/wpa3-missed-opportunity.html)
+
+## Additional Thanks
+
+Also, _huge_ thank you to [FreqyXin](https://twitter.com/FreqyXin) for helping move EAPHammer's documentation to this wiki.
