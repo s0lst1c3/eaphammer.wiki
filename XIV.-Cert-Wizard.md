@@ -94,12 +94,12 @@ For example, the following command generates and imports a self-signed certifica
 
 ```
 ./eaphammer --bootstrap \
-	--cn bugreport
-	--country US\
-	--state Washington\
-	--locale Seattle\
-	--org BigScaryEDRVendor\
-	--org-unit Legal\
+	--cn bugreport \
+	--country US \
+	--state Washington \
+	--locale Seattle \
+	--org BigScaryEDRVendor \
+	--org-unit Legal \
 	--email bugreport@bsevendor.com
 ```
 
