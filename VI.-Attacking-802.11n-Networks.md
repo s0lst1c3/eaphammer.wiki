@@ -93,6 +93,7 @@ To make things easier, you can let eaphammer choose a valid secondary channel fo
 ```
 # automatically selects a valid secondary channel
 ./eaphammer -e easyPeasy \
+	-i wlan0 \
 	--hw-mode n \
 	--channel 1 \
 	--channel-width 40 \
@@ -100,6 +101,7 @@ To make things easier, you can let eaphammer choose a valid secondary channel fo
 
 # also automatically selects a valid secondary channel (with less typing)
 ./eaphammer -e ezpz \
+	-i wlan0 \
 	--hw-mode n \
 	--channel 1 \
 	--channel-width 40 
