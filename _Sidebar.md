@@ -39,7 +39,7 @@
 * ### [X. ESSID Cloaking](X.-ESSID-Cloaking)
 * ### [XI. Using Karma](XI.-Using-Karma)
 * ### [XII. PMKID Attacks Against WPA PSK and WPA2 PSK Networks](XII.-PMKID-Attacks-Against-WPA-PSK-and-WPA2-PSK-Networks)
-* ### [Password Spraying](Password-Spraying)
+* ### [XIII. Password Spraying](XIII.-Password-Spraying)
 * ### [Cert Wizard](Cert-Wizard)
 * [Interactive Mode](Interactive-Mode)
 * [Creating Certificates](Creating-Certificates)
