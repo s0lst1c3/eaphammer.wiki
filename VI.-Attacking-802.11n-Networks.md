@@ -69,8 +69,7 @@ You can use the --ht40 flag to manually place the secondary channel either above
 	--ht40 plus
 
 # secondary channel below primary channel
-./eaphammer \
-    -e spikeyfruit \
+./eaphammer -e spikeyfruit \
     -i wlan0 \
     -c 6 \
     --hw-mode n \
