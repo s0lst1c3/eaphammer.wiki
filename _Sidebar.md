@@ -51,5 +51,5 @@
     * [XIV.3.a - Password Protected Private Keys](XIV.-Cert-Wizard#xiv3a---password-protected-private-keys)
   * [XIV.4 - Listing Previously Imported or Created Certificates `--cert-wizard list`](XIV.-Cert-Wizard#xiv4---listing-previously-imported-or-created-certificates---cert-wizard-list)
   * [XIV.5 - Regenerating Diffie Hellman (DH) Parameters `--cert-wizard dh`](XIV.-Cert-Wizard#xiv5---regenerating-diffie-hellman-dh-parameters---cert-wizard-dh)
-* [Overriding EAPHammer's Static Configuration](Overriding-EAPHammer's-Static-Configuration)
-11. ### [Advanced Granular Controls](Advanced-Granular-Controls)
+  * [XIV.6 - Overriding EAPHammer's Static Configuration](XIV.-Cert-Wizard#xiv6---overriding-eaphammers-static-configuration)
+* ### [XV. Advanced Granular Controls](XV.-Advanced-Granular-Controls)
