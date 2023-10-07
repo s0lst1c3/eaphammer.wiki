@@ -32,7 +32,7 @@ Next run the parrot-setup file as shown below to complete the eaphammer setup pr
 	./ubuntu-setup
 
 
-III. Other Distros
+IV. Other Distros
 -----------------
 
 If you are not using Kali or Parrot, you can still compile eaphammer. I just haven't written a setup script for your distro yet, which means you'll have to do it manually. Ask yourself whether you understand the following:
