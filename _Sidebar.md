@@ -3,7 +3,9 @@
 
 ## [Setup Guide](Setup-Guide)
 * ### [I. Kali Setup Instructions](Setup-Guide#i-kali-setup-instructions)
-* ### [II. Other Distros](Setup-Guide#i-kali-setup-instructions)
+* ### [II. Parrot OS (Security)](Setup-Guide#ii-parrot-os-security)
+* ### [III. Ubuntu](Setup-Guide#iii-ubuntu)
+* ### [IV. Other Distros](Setup-Guide#iv-other-distros)
 ## [Usage Guide](Usage-Guide)
 * ### [I. x.509 Certificate Generation](I.-x.509-Certificate-Generation)
 * ### [II. Stealing RADIUS Credentials Using EAPHammer](II.-Stealing-RADIUS-Credentials-Using-EAPHammer)
