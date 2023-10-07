@@ -56,5 +56,5 @@
   * [XIV.6 - Overriding EAPHammer's Static Configuration](XIV.-Cert-Wizard#xiv6---overriding-eaphammers-static-configuration)
 * ### [XV. Attacking Opportunistic Wireless Encryption](XV.-Attacking-Opportunistic-Wireless-Encryption)
 * ### [XVI. Protected Management Frames](XVI.-Protected-Management-Frames)
-* ### [XVII. Advanced Granular Controls](XVII.-Advanced-Granular-Controls)
+* ### [XVIII. Advanced Granular Controls](XVIII.-Advanced-Granular-Controls)
 ## [Acknowledgements](Acknowledgements)
