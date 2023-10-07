@@ -9,10 +9,33 @@ Next run the kali-setup file as shown below to complete the eaphammer setup proc
 
 	./kali-setup
 
-II. Other Distros
+II. Parrot OS (Security)
+------------------------
+
+Begin by cloning the __eaphammer__ repo using the following command:
+
+	git clone https://github.com/s0lst1c3/eaphammer.git
+
+Next run the parrot-setup file as shown below to complete the eaphammer setup process. This will install dependencies and compile the project:
+
+	./parrot-setup
+
+III. Ubuntu
+-----------
+
+Begin by cloning the __eaphammer__ repo using the following command:
+
+	git clone https://github.com/s0lst1c3/eaphammer.git
+
+Next run the parrot-setup file as shown below to complete the eaphammer setup process. This will install dependencies and compile the project:
+
+	./ubuntu-setup
+
+
+III. Other Distros
 -----------------
 
-If you are not using Kali, you can still compile eaphammer. I just haven't written a setup script for your distro yet, which means you'll have to do it manually. Ask yourself whether you understand the following:
+If you are not using Kali or Parrot, you can still compile eaphammer. I just haven't written a setup script for your distro yet, which means you'll have to do it manually. Ask yourself whether you understand the following:
 
 - python-devel vs python-dev
 - service vs systemctl
@@ -27,7 +50,6 @@ Use your package manager to install each of the dependencies listed in `kali-dep
 
 Once you have installed each of the dependencies listed in `kali-dependencies.txt`, you'll need to install some additional packages that ship with Kali by default. These packages are listed below. If you're on a distro that uses httpd instead of apache2, install that instead.
 
-- dsniff
 - apache2
 
 Compile hostapd using the following commands:
